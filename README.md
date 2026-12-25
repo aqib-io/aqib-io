@@ -25,10 +25,13 @@ Senior full-stack and AI engineer. I build AI-powered SaaS products, from the fi
 
 #### Tech
 
-- **AI:** Python · FastAPI · LangGraph · LangChain · OpenAI
+- **AI:** Python · FastAPI · LangGraph · LangChain · OpenAI · AWS Bedrock
 - **Web:** TypeScript · Next.js · React · Vue · Node.js · NestJS
-- **Databases:** PostgreSQL · MySQL · MongoDB · Redis (SQL and NoSQL)
-- **Cloud and DevOps:** AWS · Azure · Docker · GitHub Actions
+- **Databases:** PostgreSQL · MySQL · MongoDB · DynamoDB · Redis (SQL and NoSQL)
+- **AWS:** Lambda · Bedrock · DynamoDB · sign-in and access control · CI/CD pipelines · monitoring
+- **Azure:** Speech · Cognitive Services · Communication Services · Functions · SignalR · Azure AD single sign-on
+- **Testing:** unit tests with Jest and Vitest · end-to-end tests with Playwright
+- **DevOps:** Docker · GitHub Actions · CI/CD
 
 #### Work with me
 
