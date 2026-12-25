@@ -4,7 +4,7 @@ Senior full-stack and AI engineer. I build AI-powered SaaS products, from the fi
 
 [Website and case studies](https://www.muhammadaqib.com) · [Book a call](https://www.muhammadaqib.com/book-a-call) · [LinkedIn](https://www.linkedin.com/in/muhammad-aqib-awan/)
 
-My day-to-day work at Revnix is under my work account, [@aqib-rx](https://github.com/aqib-rx), with 1,900+ contributions in the last year.
+My day-to-day work at Revnix is under my work account, [@aqib-rx](https://github.com/aqib-rx), with 5,000+ contributions in the last year.
 
 ---
 
