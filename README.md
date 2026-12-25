@@ -11,7 +11,7 @@ My day-to-day work at Revnix is under my work account, [@aqib-rx](https://github
 #### What I'm building
 
 - **[Nextly](https://github.com/nextlyhq/nextly)**: an open-source CMS for Next.js with a visual page builder. I helped plan it from the start, and I'm one of its top three contributors, with 340+ merged pull requests. We built the websites of two John Deere dealers in the US on it, each in 2 to 4 weeks. My Nextly work is under my work account, [@aqib-rx](https://github.com/aqib-rx) ([see my pull requests](https://github.com/nextlyhq/nextly/pulls?q=is%3Apr+author%3Aaqib-rx+is%3Amerged)).
-- **Rext**: an AI writing platform for SEO teams. It researches Google results, writes the article, checks the facts, and waits for an editor before anything is published. It cut article creation time by about 80%. The code is private, so [read how we built it](https://www.muhammadaqib.com/work/rext).
+- **[Rext](https://rext.ai/)**: an AI writing platform for SEO teams. It researches Google results, writes the article, checks the facts, and waits for an editor before anything is published. It cut article creation time by about 80%. The code is private, so [read how we built it](https://www.muhammadaqib.com/work/rext).
 - **[TokenSmith](https://github.com/aqib-io/tokensmith)**: my open-source library that stores, refreshes and syncs login tokens across browser tabs, for React and Vue. No dependencies, [published on npm](https://www.npmjs.com/package/tokensmith).
 
 #### Open source
