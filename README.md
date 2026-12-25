@@ -20,10 +20,10 @@ My day-to-day work at Revnix is under my work account, [@aqib-rx](https://github
 
 #### More of my work
 
-- **ComfyUI** (open-source AI creation tool, 150k+ stars), client work through Revnix: an AI translation pipeline, so new features launch in 15 languages at once. [Case study](https://www.muhammadaqib.com/work/imagineart-and-comfyui)
-- **Hubexo**, through Ciklum: cut dashboard load times from 5 to 7 seconds to under 90 milliseconds. [Case study](https://www.muhammadaqib.com/work/hubexo)
-- **Eloomi** (enterprise learning platform, now part of Dayforce), through Ciklum: led the move to Vue 3. Automated tests cut frontend bugs by 30%, and shared components cut design inconsistencies by 60%. [Case study](https://www.muhammadaqib.com/work/eloomi)
-- **ImagineArt** (one AI workspace for images, video and audio), as a senior software engineer at Vyro: I worked on the AI shorts generator, the home landing page and other product features. [Case study](https://www.muhammadaqib.com/work/imagineart-and-comfyui)
+- **[ComfyUI](https://comfy.org/)** (open-source AI creation tool, 150k+ stars), client work through Revnix: an AI translation pipeline, so new features launch in 15 languages at once. [Case study](https://www.muhammadaqib.com/work/imagineart-and-comfyui)
+- **[Hubexo](https://hubexo.com/)**, through Ciklum: cut dashboard load times from 5 to 7 seconds to under 90 milliseconds. [Case study](https://www.muhammadaqib.com/work/hubexo)
+- **[Eloomi](https://m.eloomi.com/)** (enterprise learning platform, now part of Dayforce), through Ciklum: led the move to Vue 3. Automated tests cut frontend bugs by 30%, and shared components cut design inconsistencies by 60%. [Case study](https://www.muhammadaqib.com/work/eloomi)
+- **[ImagineArt](https://www.imagine.art/home)** (one AI workspace for images, video and audio), as a senior software engineer at Vyro: I worked on the AI shorts generator, the home landing page and other product features. [Case study](https://www.muhammadaqib.com/work/imagineart-and-comfyui)
 
 #### Tech
 
